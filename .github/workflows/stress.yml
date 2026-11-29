@@ -52,7 +52,7 @@ jobs:
           # only when told to (termlens 0.11.7, #597).
           INSTA_UPDATE: new
         run: make stress-tui
-      - uses: vyncint/termlens/.github/actions/report@c5c05edf32a9ff807bea0e2f1d0991d7b95ece26 # v0.11.10
+      - uses: vyncint/termlens/.github/actions/report@f4bcbfe4d47f91723a71ccfb685277683615ec1d # v0.11.11
         if: failure()
         with:
           name: termlens-report-stress-${{ matrix.os }}

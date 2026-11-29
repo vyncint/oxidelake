@@ -205,7 +205,7 @@ jobs:
       # This renders every screen the suite left behind — and every insta
       # `.snap.new` — into the job summary, with SVG and HTML uploaded. It
       # installs termlens-cli itself, so nothing else here has to.
-      - uses: vyncint/termlens/.github/actions/report@c5c05edf32a9ff807bea0e2f1d0991d7b95ece26 # v0.11.10
+      - uses: vyncint/termlens/.github/actions/report@f4bcbfe4d47f91723a71ccfb685277683615ec1d # v0.11.11
         if: failure()
         with:
           name: termlens-report-linux-${{ matrix.lane.name }}
@@ -252,7 +252,7 @@ jobs:
         run: make test-metal-device
       # macOS is the leg where the PTY suite times out first, and the one
       # nobody can reproduce locally on a Linux box.
-      - uses: vyncint/termlens/.github/actions/report@c5c05edf32a9ff807bea0e2f1d0991d7b95ece26 # v0.11.10
+      - uses: vyncint/termlens/.github/actions/report@f4bcbfe4d47f91723a71ccfb685277683615ec1d # v0.11.11
         if: failure()
         with:
           name: termlens-report-metal
